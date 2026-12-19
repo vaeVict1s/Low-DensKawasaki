@@ -14,7 +14,7 @@ This repository accompanies my Master's Thesis in Mathematical Physics (*110/110
 * `src/mersenne.cpp` / `src/randomc.h` — Mersenne Twister pseudo-random number generator.
 * `src/myoptLexer.*`, `src/myoptParser.*`, `src/myoptSymtab.*` — Command-line option lexer, parser, and symbol table.
 * `src/CMakeLists.txt` — CMake build configuration.
-* `DocumentoTesi.pdf` & `PresentazioneTesi.*` — Master's Thesis manuscript and defense presentation.
+* `DocumentoTesi.pdf` & `PresentazioneTesi.pdf` — Master's Thesis manuscript and defense presentation.
 
 ---
 
